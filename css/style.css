@@ -1,0 +1,45 @@
+
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: #ffffff; 
+    color: #000000; 
+}
+/* Container for layout control */
+.container {
+    max-width: 1200px;
+}
+
+
+/* Row for flexbox layout */
+.row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+/* Primary button color for vibrant events theme */
+.btn-primary {
+    background-color: #0056b3; 
+}
+
+/* Badge styling for categories */
+.badge {
+    font-size: 1rem;
+    cursor: pointer; /* Make badges clickable */
+}
+
+/* RTL support for Arabic */
+body.lang-ar {
+    direction: rtl;
+    text-align: right;
+}
+
+/* Card styling for dark theme */
+.card {
+    background-color: #ffffff; 
+    border:4px;
+}
+
+/* Card image sizing */
+.card-img-top {
+    object-fit: cover;
+}
